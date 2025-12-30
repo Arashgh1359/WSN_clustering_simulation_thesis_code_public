@@ -1,0 +1,28 @@
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+env/
+venv/
+*.egg-info/
+
+# Ignore output/result folders
+New results/
+results/
+outputs/
+logs/
+*.log
+*.txt
+*.csv
+*.npy
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
