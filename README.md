@@ -45,6 +45,17 @@ scientific contribution.
 
 ---
 
+## Requirements
+- Python 3.9 or higher
+
+All required Python dependencies are listed in the `requirements.txt` file.
+
+Install them using:
+```bash
+pip install -r requirements.txt
+```
+---
+
 ## Project Structure
 ```text
 .
@@ -74,3 +85,4 @@ scientific contribution.
 ├──simulation
 ├──visualization
 └── README.md
+```
